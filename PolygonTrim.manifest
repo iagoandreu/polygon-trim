@@ -1,0 +1,13 @@
+{
+    "autodeskProduct": "Fusion",
+    "type": "addin",
+    "id": "83c925a3-dc77-4d01-8fa9-b61b143bb80a",
+    "author": "Iago Andreu",
+    "description": {
+        "": "Trim bodies with an outline drawn in the view: remove the inside, the outside, or split, with a live red preview."
+    },
+    "version": "1.0.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
